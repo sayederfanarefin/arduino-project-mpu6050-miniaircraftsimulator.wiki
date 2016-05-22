@@ -6,6 +6,7 @@ I just used some coding examples provided by Processing and Arduino to come up  
 NECESSARY LINKS:
 
 About the core component: [link to the official page](http://www.invensense.com/products/motion-tracking/6-axis/mpu-6050/)
+
 Blog: [A small blog writing](https://sayederfanarefin.wordpress.com/2016/02/01/mini-air-craft-simulator/)
 
 A SHORT VIDEO ON MY PROJECT: [Availabe on Youtube](https://www.youtube.com/watch?v=F5_mOogLrGY&feature=youtu.be)
